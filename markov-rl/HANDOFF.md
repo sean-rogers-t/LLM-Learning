@@ -1,3 +1,11 @@
 # Markov chains and reinforcement learning handoff
 
 Updated 2026-11-02. Existing cumulative LaTeX lecture notes through Lesson 4 are in lectures/; the compiled PDF is maintained separately. Course topics include Markov chains, transition matrices, policy evaluation, hitting times, discounted returns, Bellman equations, and policy improvement. Later conversation requested clear definitions distinguishing V^π, V^π(s), Q^π, and the transient-state submatrix Q. Check current course position with Sean before assuming the lesson is complete. Use lesson overviews, guided derivations, one question at a time, spaced repetition, quizzes and cumulative LaTeX notes with solutions. Avoid meta-commentary in lecture notes. Schedule only when requested.
+
+## Planned lab: from exact values to PufferLib
+
+Keep the immediate next exercise in the existing Basic/Upgraded example, not a new environment. Start with spaced recall: for deterministic π, why does V^π(s) = Q^π(s, π(s)), and what average replaces that for a stochastic policy? Then ask Sean to derive the value when each visit to Basic uses a fair coin to choose Collect or Upgrade (γ = 0.8). Compare the exact values to sampled discounted returns in a small Python simulation, then use the two action values to take one greedy policy-improvement step. Give hints before showing the derivation.
+
+After Monte Carlo evaluation and advantage are familiar, use [PufferLib Breakout](https://puffer.ai/docs.html) as an optional deep RL lab. Identify observations, actions, rewards and rollout boundaries; relate the critic's value estimate to V^π and the advantage estimate to Q^π(s,a) − V^π(s). Explain that its PPO variant makes approximate policy updates, not exact tabular policy iteration. Compare a random baseline and the learned policy over fresh episodes, reporting score variability as well as mean score. The documented 5.0 trainer requires NVIDIA CUDA; without it, [watch a trained policy](https://puffer.ai/ocean.html) or use CPU evaluation and keep the hands-on learning exercise in Python.
+
+This is planned practice, not a completed lesson or a prerequisite for continuing. Use the course examples directly rather than drawing a slot-work analogy.
