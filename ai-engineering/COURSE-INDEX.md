@@ -12,8 +12,12 @@ Canonical provider: GitHub, sean-rogers-t/LLM-Learning, ai-engineering. This ind
 - [Lesson 1](lessons/0001-first-token-vs-finished-answer.html), [timing reference](reference/timing.html), [shared stylesheet](assets/course.css)
 - [Resume and exact next question](HANDOFF.md)
 
-## Resume
+## Status
+
+Resource collection only. The course is paused until Sean asks to develop or start it.
+
+## If resumed
 
 - Lesson 1 prepared, not completed. No learning evidence yet.
-- Next: recall why average latency hides a slow tail, then derive the first-token/finish crossover.
+- Draft starting question: recall why average latency hides a slow tail, then derive the first-token/finish crossover.
 - Next retrieval review: define client TTFT and count the intervals after the first token in the next session.

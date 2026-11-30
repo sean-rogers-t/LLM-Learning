@@ -1,6 +1,8 @@
 # AI Engineering
 
-Build, evaluate, and serve a small LLM application you can explain and defend in a research engineering interview. This is a proposed six-module path, not six deadlines. Start with one 25–30 minute guided session; each module can span multiple sessions. An optional 30–60 minute lab follows when useful.
+**Status: resource collection only.** Start with the [annotated resources](RESOURCES.md). The outline and sample lesson below are drafts for later, not an active course.
+
+Build, evaluate, and serve a small LLM application you can explain and defend in a research engineering interview. This is a proposed six-module path, not six deadlines. If activated, start with one 25–30 minute guided session; each module can span multiple sessions. An optional 30–60 minute lab follows when useful.
 
 [Mission](MISSION.md) · [Sources](RESOURCES.md) · [Resume](HANDOFF.md)
 
@@ -21,4 +23,4 @@ Build a small **citation-first Q&A tool** over a fixed set of public technical d
 
 **How we’ll work:** start with a 2–3 paragraph overview and spaced recall, work through one derivation question at a time, then use a small coding or measurement task. At subsequent sessions revisit one prior idea after roughly 1, 3 and 7 days (or equivalent session spacing, no reminders implied). No GPU or paid API needed to begin; choose the capstone runtime after confirming hardware and budget.
 
-**Start here:** [Lesson 1 source and exercise](lessons/0001-first-token-vs-finished-answer.html) (download the HTML to use its answer checker), or resume from the [current question](HANDOFF.md).
+**Draft materials for later:** [Lesson 1 source and exercise](lessons/0001-first-token-vs-finished-answer.html) (download the HTML to use its answer checker), or resume from the [current question](HANDOFF.md).
