@@ -14,6 +14,8 @@
 - [Pavel’s 100 Days of CUDA](https://github.com/pavelsimo/100-days-of-cuda) · GPU-kernel practice log, not a prerequisite or a 100-day commitment. Compare naive matrix multiplication (Day 3) with the memory-access optimizations in Day 15, then look at softmax attention (Day 14) or RMSNorm (Day 20). Optional inference-systems practice if NVIDIA GPU access is available. [Project site](https://pavelsimo.github.io/100-days-of-cuda/).
 - [vLLM benchmark documentation](https://docs.vllm.ai/en/latest/cli/bench/serve/) · Measurement tooling for a compatible optional backend. Start from the same workload and consistent timing definitions on CPU before extending.
 
+- [CampusX: AI Engineering Roadmap](https://ai-engineer-roadmap-2026.vercel.app/) · Free syllabus/checklist for building and operating LLM applications, not a commitment to all 286 sessions or a replacement for model and inference fundamentals. Start with [Level 7: LLM Evaluations](https://ai-engineer-roadmap-2026.vercel.app/level/7/), especially §7.7 on regression testing. Use [Level 2](https://ai-engineer-roadmap-2026.vercel.app/level/2/) for structured outputs and tracing, and [Level 10](https://ai-engineer-roadmap-2026.vercel.app/level/10/) when ready to put evals into a deployment workflow.
+
 ## Wisdom (Communities)
 
 - [vLLM project discussions](https://github.com/vllm-project/vllm/discussions) · A place to compare benchmark methodology later. Bring a minimal reproduction and no private data.
