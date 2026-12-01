@@ -11,6 +11,7 @@
 - [Vaswani et al., Attention Is All You Need](https://arxiv.org/abs/1706.03762) · Original attention architecture; §3.2 for the attention calculation. Our decoder-only exercises use that operation, not the paper’s complete encoder–decoder architecture.
 - [Mohri, Rostamizadeh and Talwalkar: Foundations of Machine Learning](https://cs.nyu.edu/~mohri/mlbook/) · Use the official notes as supplemental reading on generalization; use Sean’s Statistics course for variability and experimental design.
 - [CMU 15-213](https://www.cs.cmu.edu/~213/schedule.html) · The memory and optimization lectures are supplementary background, not a substitute for GPU measurements.
+- [Pavel’s 100 Days of CUDA](https://github.com/pavelsimo/100-days-of-cuda) · GPU-kernel practice log, not a prerequisite or a 100-day commitment. Compare naive matrix multiplication (Day 3) with the memory-access optimizations in Day 15, then look at softmax attention (Day 14) or RMSNorm (Day 20). Optional inference-systems practice if NVIDIA GPU access is available. [Project site](https://pavelsimo.github.io/100-days-of-cuda/).
 - [vLLM benchmark documentation](https://docs.vllm.ai/en/latest/cli/bench/serve/) · Measurement tooling for a compatible optional backend. Start from the same workload and consistent timing definitions on CPU before extending.
 
 ## Wisdom (Communities)
