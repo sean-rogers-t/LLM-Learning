@@ -17,6 +17,7 @@
 
 - [CampusX: AI Engineering Roadmap](https://ai-engineer-roadmap-2026.vercel.app/) · Free syllabus/checklist for building and operating LLM applications, not a commitment to all 286 sessions or a replacement for model and inference fundamentals. Start with [Level 7: LLM Evaluations](https://ai-engineer-roadmap-2026.vercel.app/level/7/), especially §7.7 on regression testing. Use [Level 2](https://ai-engineer-roadmap-2026.vercel.app/level/2/) for structured outputs and tracing, and [Level 10](https://ai-engineer-roadmap-2026.vercel.app/level/10/) when ready to put evals into a deployment workflow.
 - [Princeton COS 460: AI Safety and Alignment](https://www.ehazan.com/cos460/spring2027/) · Optional reading for evaluation design. Week 2 compares item response theory, pairwise ratings, and task-completion horizons; Week 8 looks at proxy rewards and goal misgeneralization. For a math benchmark, use these to write down what the score measures and what it misses. No course enrollment or prerequisite.
+- [The Little Book of Agent Engineering (updated PDF)](https://www.dropbox.com/scl/fi/gh4pjn4kqhlhi71cst3gv/Agents_intro.pdf?rlkey=wc3xtehslitfynkbut5l3vitx&dl=0) · Giuseppe Paleologo (Gappy) + Agents. Optional reference for designing agent workflows and their evaluations. Use the November 23, 2026 revision with the [author’s companion code](https://drive.google.com/drive/folders/1nleVTNrQHoH5qq0ANdM-Ekzn4YEUWgqS); no need to read the whole book before building.
 
 ## Wisdom (Communities)
 
