@@ -16,6 +16,7 @@
 - [vLLM benchmark documentation](https://docs.vllm.ai/en/latest/cli/bench/serve/) · Measurement tooling for a compatible optional backend. Start from the same workload and consistent timing definitions on CPU before extending.
 
 - [CampusX: AI Engineering Roadmap](https://ai-engineer-roadmap-2026.vercel.app/) · Free syllabus/checklist for building and operating LLM applications, not a commitment to all 286 sessions or a replacement for model and inference fundamentals. Start with [Level 7: LLM Evaluations](https://ai-engineer-roadmap-2026.vercel.app/level/7/), especially §7.7 on regression testing. Use [Level 2](https://ai-engineer-roadmap-2026.vercel.app/level/2/) for structured outputs and tracing, and [Level 10](https://ai-engineer-roadmap-2026.vercel.app/level/10/) when ready to put evals into a deployment workflow.
+- [Princeton COS 460: AI Safety and Alignment](https://www.ehazan.com/cos460/spring2027/) · Optional reading for evaluation design. Week 2 compares item response theory, pairwise ratings, and task-completion horizons; Week 8 looks at proxy rewards and goal misgeneralization. For a math benchmark, use these to write down what the score measures and what it misses. No course enrollment or prerequisite.
 
 ## Wisdom (Communities)
 
