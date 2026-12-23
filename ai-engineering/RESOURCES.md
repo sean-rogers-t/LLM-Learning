@@ -22,6 +22,29 @@
 - [Princeton COS 460: AI Safety and Alignment](https://www.ehazan.com/cos460/spring2027/) · Optional reading for evaluation design. Week 2 compares item response theory, pairwise ratings, and task-completion horizons; Week 8 looks at proxy rewards and goal misgeneralization. For a math benchmark, use these to write down what the score measures and what it misses. No course enrollment or prerequisite.
 - [The Little Book of Agent Engineering (updated PDF)](https://www.dropbox.com/scl/fi/gh4pjn4kqhlhi71cst3gv/Agents_intro.pdf?rlkey=wc3xtehslitfynkbut5l3vitx&dl=0) · Giuseppe Paleologo (Gappy) + Agents. Optional reference for designing agent workflows and their evaluations. Use the November 23, 2026 revision with the [author’s companion code](https://drive.google.com/drive/folders/1nleVTNrQHoH5qq0ANdM-Ekzn4YEUWgqS); no need to read the whole book before building.
 
+### Free ML theory and systems course bank
+
+Collected from [Noah Finkelstein's December 23, 2026 resource roundup](https://x.com/n0ahfinkelstein/status/2135837595464556689) (also links a broader [computer science curriculum](https://x.com/n0ahfinkelstein/status/2135221567973974170)). This is a reference bank, not a new enrollment or syllabus. The post's career advice is its author's opinion; the individual resources are worth evaluating on their own merits.
+
+**Highest priority for Sean's applied AI and evaluation goals**
+- [Stanford CS336: Language Modeling from Scratch](https://cs336.stanford.edu/) · End-to-end LLM training, tokenization, transformers, systems, scaling and evaluation. Start with Assignment 1 components using small models; advanced systems work expects PyTorch and GPU experience. [Official assignments](https://github.com/stanford-cs336).
+- [CMU 10-414/10-714: Deep Learning Systems](https://dlsyscourse.org/) · Implement learning-system primitives and accelerators; useful follow-on to MiniTorch.
+- [Karpathy micrograd](https://github.com/karpathy/micrograd) · Tiny scalar autodiff implementation; a compact starting point for gradient checks. [llm.c](https://github.com/karpathy/llm.c) · C/CUDA training implementation. [nanochat](https://github.com/karpathy/nanochat) · Small end-to-end language-model project.
+- [Stanford CS229M](https://web.stanford.edu/class/cs229m/) and [MIT 18.657](https://ocw.mit.edu/courses/18-657-mathematics-of-machine-learning-fall-2015/) · Statistical learning theory and mathematical foundations; choose relevant topics rather than repeating basic math.
+- [Sasha Rush GPU Puzzles](https://github.com/srush/GPU-Puzzles) and [LLM Training Puzzles](https://github.com/srush/LLM-Training-Puzzles) · Targeted GPU and distributed-training exercises.
+- [MIT 6.5940: Efficient Deep Learning Computing](https://hanlab.mit.edu/courses/2024-fall-65940) · Efficiency, compression and hardware-aware ML; supplement inference study.
+- [Sebastian Raschka: LLMs from Scratch](https://github.com/rasbt/LLMs-from-scratch) · Companion implementation code for developing GPT-style models in PyTorch.
+
+**Optional theory refreshers**
+- [MIT 18.065](https://ocw.mit.edu/courses/18-065-matrix-methods-in-data-analysis-signal-processing-and-machine-learning-spring-2018/) and [18.S096](https://ocw.mit.edu/courses/18-s096-matrix-calculus-for-machine-learning-and-beyond-january-iap-2023/) · Applied matrix methods and derivatives.
+- [MIT 6.436J](https://ocw.mit.edu/courses/6-436j-fundamentals-of-probability-fall-2018/), [6.441](https://ocw.mit.edu/courses/6-441-information-theory-spring-2016/), and [18.650](https://ocw.mit.edu/courses/18-650-statistics-for-applications-fall-2016/) · Probability, information theory, and applied statistics.
+- [Stanford EE364A: Convex Optimization](https://www.stanford.edu/class/ee364a/) and [Boyd & Vandenberghe textbook](https://web.stanford.edu/~boyd/cvxbook/) · Optimization reference.
+- [CS229](https://cs229.stanford.edu/), [CS224N](https://web.stanford.edu/class/cs224n/), [CS234](https://www.stanford.edu/class/cs234/), [CS224W](https://web.stanford.edu/class/cs224w/), [CS231n](https://cs231n.stanford.edu/), [MIT 6.S191](https://introtodeeplearning.com/) and [MIT 6.S184](https://diffusion.csail.mit.edu/) · Core ML, language, reinforcement learning, graphs, vision and generative modeling.
+- [Elements of Statistical Learning](https://hastie.su.domains/ElemStatLearn/), [Probabilistic Machine Learning](https://probml.github.io/pml-book/), [Mathematics for Machine Learning](https://mml-book.github.io/), [Sutton and Barto RL](http://incompleteideas.net/book/the-book-2nd.html) · Reference textbooks.
+- [Lil'Log](https://lilianweng.github.io/), [Distill](https://distill.pub/), [Hugging Face Learn](https://huggingface.co/learn), [Illustrated Transformer](https://jalammar.github.io/illustrated-transformer/) and [Spinning Up](https://spinningup.openai.com/) · Explanations and practical tutorials; [labml implementations](https://github.com/labmlai/annotated_deep_learning_paper_implementations) for examples.
+
+Prioritize small implementation and evaluation artifacts. Do not make the whole collection a prerequisite to the existing mathematical evaluation benchmark or career applications. Public course links were collected from the post; individual assignments, access requirements, and current offerings should be checked when selected.
+
 ## Wisdom (Communities)
 
 - [vLLM project discussions](https://github.com/vllm-project/vllm/discussions) · A place to compare benchmark methodology later. Bring a minimal reproduction and no private data.
