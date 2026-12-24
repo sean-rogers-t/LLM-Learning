@@ -45,6 +45,11 @@ Collected from [Noah Finkelstein's December 23, 2026 resource roundup](https://x
 
 Prioritize small implementation and evaluation artifacts. Do not make the whole collection a prerequisite to the existing mathematical evaluation benchmark or career applications. Public course links were collected from the post; individual assignments, access requirements, and current offerings should be checked when selected.
 
+### Post-training and coding-agent workflows
+
+- [Gaurav Jain: A Primer on RL-Post-Training for LLMs](https://x.com/i/article/2135629148018429952) · [Original post](https://x.com/gauravisnotme/status/2135783379501240609). December 23, 2026 overview of policy gradients, PPO/RLHF, DPO, verifiable rewards, GRPO, corrections to policy optimization and agentic RL. The article contains illustrative loss snippets; consult the underlying papers before implementing. For Sean's benchmark, compare a verified exact-answer reward to an explanation-based grader and keep evaluation fixtures held out from training. Optional reading after policy gradients, not a new prerequisite.
+- [Boris Cherny: how I use Claude Code today](https://x.com/bcherny/status/2135821781680509089) · December 23, 2026 thread; author describes moving toward long-running project-based agents instead of manually cycling terminal sessions. [Anthropic's official power-user guide](https://support.claude.com/en/articles/14554000-claude-code-power-user-tips) covers independent worktrees, durable repo instructions, bounded permission settings, and checks of agent output. Adapt those principles to Codex and Sean's existing projects; don't assume Claude-specific features are available in another tool.
+
 ## Wisdom (Communities)
 
 - [vLLM project discussions](https://github.com/vllm-project/vllm/discussions) · A place to compare benchmark methodology later. Bring a minimal reproduction and no private data.
