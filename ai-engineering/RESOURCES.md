@@ -54,6 +54,32 @@ Prioritize small implementation and evaluation artifacts. Do not make the whole 
 - [Gaurav Jain: A Primer on RL-Post-Training for LLMs](https://x.com/i/article/2135629148018429952) · [Original post](https://x.com/gauravisnotme/status/2135783379501240609). December 23, 2026 overview of policy gradients, PPO/RLHF, DPO, verifiable rewards, GRPO, corrections to policy optimization and agentic RL. The article contains illustrative loss snippets; consult the underlying papers before implementing. For Sean's benchmark, compare a verified exact-answer reward to an explanation-based grader and keep evaluation fixtures held out from training. Optional reading after policy gradients, not a new prerequisite.
 - [Boris Cherny: how I use Claude Code today](https://x.com/bcherny/status/2135821781680509089) · December 23, 2026 thread; author describes moving toward long-running project-based agents instead of manually cycling terminal sessions. [Anthropic's official power-user guide](https://support.claude.com/en/articles/14554000-claude-code-power-user-tips) covers independent worktrees, durable repo instructions, bounded permission settings, and checks of agent output. Adapt those principles to Codex and Sean's existing projects; don't assume Claude-specific features are available in another tool.
 
+### Agent engineering and post-training: optional course bank
+
+- [Stanford CS329Z: Engineering AI Agents](https://cs329z.stanford.edu/) · Agent loops, retrieval, tools/MCP, memory, orchestration and evaluation. Start with [Assignment 1: Building an Agent Harness](https://github.com/cs329z/assignment1-harness); run deterministic tests before live API calls. [Source post](https://x.com/deanwperkins/status/2136817885519524259).
+- [Hugging Face: Training Agents](https://huggingface.co/learn/training-agents-course/en/unit0/introduction) · Post-training with supervised traces, distillation and GRPO; Units 5–6 address RL environments and training through harnesses, followed by a final project. Prioritize evaluation design and environment/reward correctness; compute exercises may cost money. [Course announcement](https://x.com/SergioPaniego/status/2137571273253195975).
+- [Stanford CS146S: The Modern Software Developer](https://themodernsoftware.dev/) · Spec-driven development, MCP, skills, loop engineering and testing of coding agents. Useful alongside CS329Z; this is a standalone course reference (association with the shared CodeWithSravya post was not verified).
+- [Sebastian Raschka: Building Reasoning Models from Scratch](https://magazine.sebastianraschka.com/p/building-reasoning-models) · Focus on mathematical answer verifiers and verifiable reinforcement-learning rewards. Optional alternative implementation track. Association with the shared social post was not verified.
+- [Nathan Lambert: RLHF book and course](https://rlhfbook.com/course) · Post-training foundations and evaluation; pair with [Markov chains and RL optional readings](../markov-rl/README.md#optional-readings).
+- [CampusX LLM evaluation video playlist](https://www.youtube.com/playlist?list=PLEneLIDJFpcA) · Supplementary Hindi/English video material; use the existing evaluation roadmap and English-language course alternatives first. Exact referring social post not verified.
+- [Matt Palmer: From Assistant to Software Factory](https://youtu.be/nxi9M5jVTs0) · Workflow case study, from interactive assistant to recurring work and coordinated agents. [Source post](https://x.com/mattyp/status/2135752309174948193). Treat demonstrations as anecdotes, not reliability benchmarks.
+- [Theo: minimal agent tooling versus shipping](https://x.com/theo/status/2136900444899205232) · Practitioner opinion: measure whether a custom skill or workflow solves repeatable friction before expanding the harness.
+- [Nikita Rai: AI engineering interview notes](https://x.com/Nikita26rai/status/2136150198825169337) · Optional interview checklist; post subject confirmed, attached images not yet reviewed. Check individual claims before studying from them.
+
+### Performance engineering
+
+- [Modern Microprocessors: A 90-Minute Guide](https://www.lighterra.com/papers/modernmicroprocessors/) · CPU pipelines, caches, instruction scheduling and memory access. [Source post](https://x.com/robdecoded/status/2136740104190509155).
+- [MIT Performance Engineering](https://performanceengineering.mit.edu/), [Agner Fog optimization manuals](https://agner.org/optimize/), [Brendan Gregg Linux Performance](https://brendangregg.com/linuxperf.html), and [uops.info](https://uops.info/) · Practical companion to CMU 15-213. Establish a baseline, profile, then test a single optimization against the same workload. [Resource roundup](https://x.com/Ritanshu347/status/2134374458118770900).
+
+### Mathematical foundations and reproducibility
+
+- [MIT 9.520: Statistical Learning Theory and Applications](https://poggio-lab.mit.edu/9-520) · Regularization, kernels, generalization and neural networks. [Resource post](https://x.com/Riazi_Cafe_en/status/2136776535986385099).
+- [Geometric Deep Learning: book and slides](https://geometricdeeplearning.com/book/) · Group representations, equivariance and graph/geometric domains; start with Chapters 3 and 7. [Resource announcement](https://x.com/Nithinlogs/status/2136429570693931276).
+- [Christoffer Bjelke on AI infrastructure](https://x.com/chribjel/status/2136556636567195761) and [Beff on training-recipe openness](https://x.com/beffjezos/status/2136614349326201217) · Optional discussion prompts about architecture, training infrastructure, and reproducibility. Separate disclosure of architecture and weights from release of data, code, hyperparameters and sufficient evidence to reproduce results; company claims are not independently established here.
+- See [mathematical reading and applications](../MATHEMATICS-RESOURCES.md) for tensor geometry and Lie-group applications.
+
+These are optional resources, not additional required courses or a change to the active syllabus.
+
 ## Wisdom (Communities)
 
 - [vLLM project discussions](https://github.com/vllm-project/vllm/discussions) · A place to compare benchmark methodology later. Bring a minimal reproduction and no private data.
